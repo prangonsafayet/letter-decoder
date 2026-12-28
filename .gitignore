@@ -8,3 +8,11 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Editor and caches
+.vscode/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.DS_Store
+.env
